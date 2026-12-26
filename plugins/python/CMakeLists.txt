@@ -114,4 +114,7 @@ install(
 
 # Keep the guide available to the companion MCP server in source builds.
 install(FILES ${CMAKE_CURRENT_SOURCE_DIR}/../../AGENTS.md
+        ${CMAKE_CURRENT_SOURCE_DIR}/../../ART_WORKFLOW.md
+        ${CMAKE_CURRENT_SOURCE_DIR}/../../LIGHT_AND_FORM.md
+        ${CMAKE_CURRENT_SOURCE_DIR}/../../VISUAL_CRITIC.md
         DESTINATION ${KDE_INSTALL_DATADIR}/krita/pykrita/cortex)

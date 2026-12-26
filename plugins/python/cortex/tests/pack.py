@@ -10,6 +10,6 @@ with ZipFile(OUT, "w") as archive:
     archive.writestr(ZipInfo("cortex.desktop"), (ROOT/"kritapykrita_cortex.desktop").read_bytes())
     for path in sorted(ROOT.glob("*.py")):
         archive.writestr(ZipInfo("cortex/"+path.name), path.read_bytes(), compress_type=ZIP_DEFLATED)
-    for path in [ROOT/"README.md", ROOT.parents[2]/"AGENTS.md"]:
+    for path in [ROOT/"README.md", *[ROOT.parents[2]/name for name in ("AGENTS.md", "ART_WORKFLOW.md", "LIGHT_AND_FORM.md", "VISUAL_CRITIC.md")]]:
         archive.writestr(ZipInfo("cortex/"+path.name), path.read_bytes(), compress_type=ZIP_DEFLATED)
 print(OUT)

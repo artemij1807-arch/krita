@@ -45,6 +45,8 @@ async def test(home):
                 assert len(all_tools) == 10, all_tools
                 guide = await session.read_resource("cortex://guide")
                 assert "cortex_draw" in guide.contents[0].text
+                for title in ("Как построить рисунок", "Свет, объём и край", "Слишком жёсткий лайн"):
+                    assert title in guide.contents[0].text
                 status = await session.call_tool("cortex_status", {})
                 assert json.loads(status.content[0].text)["backend"] == "fixture"
                 view = await session.call_tool("cortex_see", dict(doc="demo", region=[10, 5, 1, 1]))
