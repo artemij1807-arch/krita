@@ -1,0 +1,7 @@
+[Desktop Entry]
+Type=Service
+ServiceTypes=Krita/PythonPlugin
+X-KDE-Library=cortex
+X-Python-2-Compatible=false
+Name=Cortex Agent
+Comment=Opt-in local painting tools for a CLI or MCP agent
